@@ -1,0 +1,36 @@
+# Gradle
+.gradle/
+build/
+**/build/
+!gradle-wrapper.jar
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Local configuration file (sdk, keystore, etc)
+local.properties
+
+# Log/OS files
+*.log
+.DS_Store
+
+# Android
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.ap_
+
+# Crashlytics
+fabric.properties
+
+# Keystore files
+*.jks
+*.keystore
+
+# Misc
+.gradle/
